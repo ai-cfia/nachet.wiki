@@ -248,4 +248,4 @@ Cela permet d'assurer la reproductibilité et l'auditabilité des analyses.
 ---
 
 **Previous:** [User Guide](./02---User-Guide.md)
-**Next:** [FAQ](./04---FAQ.md)
+<!-- **Next:** [FAQ](./04---FAQ.md) -->
