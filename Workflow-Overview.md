@@ -1,5 +1,5 @@
 # Workflow Overview
-[Home](./Home) > [Workflow Overview](./03---Workflow-Overview)
+[Home](./Home) > [Workflow Overview](./Workflow-Overview)
 
 ## Workflow Diagram
 
@@ -247,5 +247,5 @@ Cela permet d'assurer la reproductibilité et l'auditabilité des analyses.
 
 ---
 
-**Previous:** [User Guide](./02---User-Guide.md)
-<!-- **Next:** [FAQ](./04---FAQ.md) -->
+**Previous:** [User Guide](./User-Guide.md)
+<!-- **Next:** [FAQ](./FAQ.md) -->

@@ -1,5 +1,5 @@
 # User Guide
-[Home](./Home) > [User Documentation](./02---User-Guide)
+[Home](./Home) > [User Documentation](./User-Guide)
 
 ## 1. Accessing Nachet
 
@@ -259,5 +259,5 @@ Pour le moment, il n’offre aucune fonctionnalité, mais il est prévu qu’il 
 
 ---
 
-**Next:** [Workflow Overview](./03---Workflow-Overview.md)
-**Previous:** [What is Nachet?](./01---What-Is-Nachet.md)
+**Next:** [Workflow Overview](./Workflow-Overview.md)
+**Previous:** [What is Nachet?](./What-Is-Nachet.md)

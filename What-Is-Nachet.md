@@ -1,5 +1,5 @@
 # What is Nachet?
-[Home](./Home) > [What is Nachet?](./01---What-Is-Nachet)
+[Home](./Home) > [What is Nachet?](./What-Is-Nachet)
 
 ## Overview
 
@@ -72,5 +72,5 @@ Nachet s’adresse aux analystes de laboratoire, aux spécialistes en identifica
 
 ---
 
-**Previous:** [Home](./00---Home.md)  
-**Next:** [User Guide](./02---User-Guide.md)
+**Previous:** [Home](./Home.md)  
+**Next:** [User Guide](./User-Guide.md)
