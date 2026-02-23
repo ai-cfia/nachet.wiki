@@ -6,11 +6,11 @@ Nachet is an AI-assisted laboratory software system for detecting and classifyin
 
 ## User Documentation
 
-| Page                                                       | Description                                        |
-| ---------------------------------------------------------- | -------------------------------------------------- |
-| [01 - What Is Nachet](./01---What-Is-Nachet#what-is-nachet)| High-level overview of the system and its purpose  |
-| [02 - User Guide](./02---User-Guide)                       | How to use the application                         |
-| [03 - Workflow Overview](./03---Workflow-Overview)         | Typical laboratory workflow and validation process |
+| Page                                                                         | Description                                        |
+| ---------------------------------------------------------------------------- | -------------------------------------------------- |
+| [01 - What Is Nachet](./01---What-Is-Nachet#what-is-nachet)                  | High-level overview of the system and its purpose  |
+| [02 - User Guide](./02---User-Guide#user-guide)                              | How to use the application                         |
+| [03 - Workflow Overview](./03---Workflow-Overview#workflow-overview)         | Typical laboratory workflow and validation process |
 <!-- | [04 - FAQ](./04---FAQ)                                     | Common questions and troubleshooting               |
 | [05 - Glossary](./05---Glossary)                           | Definitions of key terms                           |
 
@@ -29,9 +29,7 @@ Nachet is an AI-assisted laboratory software system for detecting and classifyin
 | [09 - Backend and Inference Logic](./09---Backend-and-Inference-Logic) | Detection and classification pipeline structure             |
 | [10 - Development Guide](./10---Development-Guide)                     | Local setup, contribution guidelines, and development notes | -->
 
-
 ---
-
 
 # Documentation Nachet
 
@@ -41,11 +39,11 @@ Nachet est un système logiciel de laboratoire assisté par intelligence artific
 
 ## Documentation utilisateur
 
-| Page                                                                              | Description                                    |
-| --------------------------------------------------------------------------------- | ---------------------------------------------- |
-| [01 - Qu’est-ce que Nachet](./01---What-Is-Nachet#quest-ce-que-nachet)            | Aperçu général du système et de son objectif   |
-| [02 - Guide de l’utilisateur](./02---User-Guide#guide-utilisateur)                | Instructions pour utiliser l’application       |
-| [03 - Vue d’ensemble du flux de travail](./03---Vue-densemble-du-flux-de-travail) | Processus typique en laboratoire et validation |
+| Page                                                                                                | Description                                    |
+| --------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| [01 - Qu’est-ce que Nachet](./01---What-Is-Nachet#quest-ce-que-nachet)                              | Aperçu général du système et de son objectif   |
+| [02 - Guide de l’utilisateur](./02---User-Guide#guide-utilisateur)                                  | Instructions pour utiliser l’application       |
+| [03 - Vue d’ensemble du flux de travail](./03---Workflow-Overview#vue-densemble-du-flux-de-travail) | Processus typique en laboratoire et validation |
 <!-- | [04 - FAQ](./04---FAQ)                                                            | Questions fréquentes et dépannage              |
 | [05 - Glossaire](./05---Glossaire)                                                | Définitions des termes clés                    |
 
