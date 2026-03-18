@@ -259,5 +259,5 @@ Pour le moment, il n’offre aucune fonctionnalité, mais il est prévu qu’il 
 
 ---
 
-**Next:** [Workflow Overview](./Workflow-Overview.md)
-**Previous:** [What is Nachet?](./What-Is-Nachet.md)
+**Next:** [Workflow Overview](./Workflow-Overview)
+**Previous:** [What is Nachet?](./What-Is-Nachet)

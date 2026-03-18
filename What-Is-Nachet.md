@@ -72,5 +72,5 @@ Nachet s’adresse aux analystes de laboratoire, aux spécialistes en identifica
 
 ---
 
-**Previous:** [Home](./Home.md)  
-**Next:** [User Guide](./User-Guide.md)
+**Previous:** [Home](./Home)  
+**Next:** [User Guide](./User-Guide)

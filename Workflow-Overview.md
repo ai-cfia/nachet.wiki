@@ -247,5 +247,5 @@ Cela permet d'assurer la reproductibilité et l'auditabilité des analyses.
 
 ---
 
-**Previous:** [User Guide](./User-Guide.md)
+**Previous:** [User Guide](./User-Guide)
 <!-- **Next:** [FAQ](./FAQ.md) -->
